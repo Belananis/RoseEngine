@@ -1,0 +1,41 @@
+{
+    "engine": {
+        "name": "Rose Engine",
+        "version": "1.0.0"
+    },
+    "window": {
+        "width": 1280,
+        "height": 720,
+        "title": "Rose Engine",
+        "resizable": true,
+        "fullscreen": false
+    },
+    "renderer": {
+        "vsync": true,
+        "clearR": 0.1,
+        "clearG": 0.1,
+        "clearB": 0.1,
+        "clearA": 1.0,
+        "majorVersion": 3,
+        "minorVersion": 3
+    },
+    "physics": {
+        "enabled": true,
+        "gravityY": -9.81,
+        "maxSubSteps": 8,
+        "fixedTimeStep": 0.016667
+    },
+    "audio": {
+        "enabled": true,
+        "masterVolume": 1.0
+    },
+    "scripting": {
+        "enabled": true,
+        "defaultScript": ""
+    },
+    "network": {
+        "enabled": false,
+        "listenPort": 8080,
+        "maxClients": 32
+    }
+}
